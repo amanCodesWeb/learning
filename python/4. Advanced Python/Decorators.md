@@ -556,7 +556,6 @@ greet("Aman")
 
 **Remember the flow:**
 
-```text
 Original Function
        |
        v
@@ -570,4 +569,3 @@ Additional Functionality
        |
        v
 Original Function Executes
-```
